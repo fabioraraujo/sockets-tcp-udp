@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Java
+*.class
+*.jar
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Arquivos recebidos pelo exemplo 06
+arquivos_recebidos/
